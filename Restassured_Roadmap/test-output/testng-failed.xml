@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OpenCart API Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="API Test Execution(failed)">
+    <classes>
+      <class name="Opencart.Order_Info">
+        <methods>
+          <include name="order_info"/>
+        </methods>
+      </class> <!-- Opencart.Order_Info -->
+    </classes>
+  </test> <!-- API Test Execution(failed) -->
+</suite> <!-- Failed suite [OpenCart API Suite] -->

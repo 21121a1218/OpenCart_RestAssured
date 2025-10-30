@@ -1,0 +1,28 @@
+package REST;
+
+import org.json.simple.JSONObject;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import io.restassured.http.Method;
+import io.restassured.response.Response;
+import io.restassured.response.ResponseBody;
+import io.restassured.specification.RequestSpecification;
+
+public class TC_02 {
+	@Test
+void Postreq()
+{
+		RestAssured.baseURI="https://demoqa.com/Account/v1";
+		RequestSpecification httprequest = RestAssured.given();
+		JSONObject requestparams=new JSONObject();
+		 requestparams.put("userName", "test_rest");
+		    requestparams.put("password", "Testrest@123"); 
+		    httprequest.body(requestparams.toJSONString());
+		    Response response = httprequest.put("/User"); 
+		    ResponseBody body = response.getBody();
+		    System.out.println(response.getStatusLine());
+		    System.out.println(body.asString());
+		    }
+}

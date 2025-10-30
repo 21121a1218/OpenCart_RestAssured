@@ -1,0 +1,25 @@
+package Opencart;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+import io.restassured.specification.RequestSpecification;
+
+public class Order_Info {
+@Test
+public void order_info()
+{
+	RestAssured.baseURI = GlobalConfig.BASE_URL;
+
+    RequestSpecification httpRequest = RestAssured.given();
+
+    httpRequest.queryParam("api_token", GlobalConfig.API_TOKEN);
+    //httpRequest.multiPart("order_id", "GlobalConfig.Order_ID");
+    Response response = httpRequest.get("?route=api/order/info=&order_id=GlobalConfig.Order_ID");
+
+    System.out.println("Response: " + response.asString());
+    Assert.assertEquals(response.getStatusCode(), 200, "Expected status code 200");
+}
+}

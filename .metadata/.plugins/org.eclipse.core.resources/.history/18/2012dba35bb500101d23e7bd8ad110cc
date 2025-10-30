@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OpenCart API Suite" verbose="1" parallel="false">
+
+    <test name="API Test Execution">
+        <classes>
+            <class name="Opencart.Create_Session" />
+            <class name="Opencart.Add_Cart" />
+             <class name="Opencart.Get_CartContent" />
+             <!--<class name="Opencart.Edit_Cart" />-->
+             <class name="Opencart.Set_Cutsomer" />
+             <class name="Opencart.Shipping_Address" />
+             <class name="Opencart.Shipping_Methods" />
+             <class name="Opencart.Shipping_Method" />
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,38 @@
+package Opencart;
+
+import org.json.simple.JSONArray;
+import org.json.simple.JSONObject;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import io.restassured.http.Method;
+import io.restassured.response.Response;
+import io.restassured.response.ResponseBody;
+import io.restassured.specification.RequestSpecification;
+
+public class Create_Session {
+	public class TC_01 {
+		@Test
+		public void getweather()
+		{
+			RestAssured.baseURI="http://192.168.2.14/opencart/upload/index.php?route=";
+			RequestSpecification httprequest = RestAssured.given();
+			JSONObject requestparams=new JSONObject();
+			 requestparams.put("username", "admin");
+		        requestparams.put("key", "AI6T7uBkzFX5hBDQvWshV2xz0nKL5CbT07r7gaTL6J8urJaRyNjvH0XGPsbDRxpLbIqgzlAjiBOPM0BFrdVFEyhjlSpbbgVFkpo5RFr6la0APS6GfQTO0esQq36Lr02ASzJ6GIX7txs7M6PZEoOVcLPgMA14RtsvP2sqyGDsj3sQGlk8Sdwf8AKW3XTXDM64VGw2tPzh5qMQqQxPaC0hXdbSoXCdJvHT6srqDXpKo4Pzesq2yFuBBDoj3ZlhkK3h");
+		        
+			    //httprequest.header("content-Type","application/json");
+			   // httprequest.body(requestparams.toJSONString());
+			    Response response = httprequest.post("api/login"); 
+			    ResponseBody body = response.getBody();
+			    System.out.println(response.getStatusLine());
+			    System.out.println(body.asString());
+			    int status=response.getStatusCode();
+			    Assert.assertEquals(status, 200);
+			   /* String header=response.header("Pragma");
+			    System.out.println(header);
+			    Assert.assertEquals(header, "no-cache");*/
+			    }
+					}
+		}

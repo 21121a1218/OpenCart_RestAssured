@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-OpenCart_API_Suite" class="navigator-link">
+              <span class="suite-name border-passed">OpenCart API Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-OpenCart_API_Suite" class="navigator-link ">
+                    <span>C:\Users\GOVARADHAN\eclipse-workspace\New\RestAssured\Restassured_Roadmap\src\test\java\Opencart\suite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-OpenCart_API_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-OpenCart_API_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-OpenCart_API_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-OpenCart_API_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-OpenCart_API_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-OpenCart_API_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">13 methods,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-OpenCart_API_Suite" class="hide-methods passed suite-OpenCart_API_Suite"> (hide)</a> <!-- hide-methods passed suite-OpenCart_API_Suite -->
+                      <a href="#" panel-name="suite-OpenCart_API_Suite" class="show-methods passed suite-OpenCart_API_Suite"> (show)</a> <!-- show-methods passed suite-OpenCart_API_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-OpenCart_API_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Add_Cart" class="method navigator-link" hash-for-method="addOrder">addOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Get_CartContent" class="method navigator-link" hash-for-method="cartcontent">cartcontent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Set_Cutsomer" class="method navigator-link" hash-for-method="customer_info">customer_info</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Payment_Methods" class="method navigator-link" hash-for-method="get_Paymentsmethods">get_Paymentsmethods</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Shipping_Methods" class="method navigator-link" hash-for-method="get_Shippingmethods">get_Shippingmethods</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Create_Session" class="method navigator-link" hash-for-method="loginAPI">loginAPI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Order_Info" class="method navigator-link" hash-for-method="order_info">order_info</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Place_Order" class="method navigator-link" hash-for-method="place_Order">place_Order</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Payment_Address" class="method navigator-link" hash-for-method="set_paymentAddress">set_paymentAddress</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Payment_Method" class="method navigator-link" hash-for-method="set_paymentMethod">set_paymentMethod</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Shipping_Method" class="method navigator-link" hash-for-method="set_shipping_Method">set_shipping_Method</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Shipping_Address" class="method navigator-link" hash-for-method="shipping_Address">shipping_Address</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-OpenCart_API_Suite" title="Opencart.Order_History_1" class="method navigator-link" hash-for-method="verifyOrderHistory">verifyOrderHistory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-OpenCart_API_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-OpenCart_API_Suite" class="panel OpenCart_API_Suite">
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Payment_Method</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="set_paymentMethod">
+                  </a> <!-- set_paymentMethod -->
+                  <span class="method-name">set_paymentMethod</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Add_Cart</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addOrder">
+                  </a> <!-- addOrder -->
+                  <span class="method-name">addOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Payment_Methods</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="get_Paymentsmethods">
+                  </a> <!-- get_Paymentsmethods -->
+                  <span class="method-name">get_Paymentsmethods</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Get_CartContent</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="cartcontent">
+                  </a> <!-- cartcontent -->
+                  <span class="method-name">cartcontent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Shipping_Method</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="set_shipping_Method">
+                  </a> <!-- set_shipping_Method -->
+                  <span class="method-name">set_shipping_Method</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Set_Cutsomer</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="customer_info">
+                  </a> <!-- customer_info -->
+                  <span class="method-name">customer_info</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Shipping_Address</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shipping_Address">
+                  </a> <!-- shipping_Address -->
+                  <span class="method-name">shipping_Address</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Payment_Address</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="set_paymentAddress">
+                  </a> <!-- set_paymentAddress -->
+                  <span class="method-name">set_paymentAddress</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Create_Session</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginAPI">
+                  </a> <!-- loginAPI -->
+                  <span class="method-name">loginAPI</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Shipping_Methods</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="get_Shippingmethods">
+                  </a> <!-- get_Shippingmethods -->
+                  <span class="method-name">get_Shippingmethods</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Order_History_1</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyOrderHistory">
+                  </a> <!-- verifyOrderHistory -->
+                  <span class="method-name">verifyOrderHistory</span>
+                  <em>
+(Verify that order history API returns 200 OK)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Order_Info</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="order_info">
+                  </a> <!-- order_info -->
+                  <span class="method-name">order_info</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+          <div class="suite-OpenCart_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Opencart.Place_Order</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="place_Order">
+                  </a> <!-- place_Order -->
+                  <span class="method-name">place_Order</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-OpenCart_API_Suite-class-passed -->
+        </div> <!-- panel OpenCart_API_Suite -->
+        <div panel-name="test-xml-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\GOVARADHAN\eclipse-workspace\New\RestAssured\Restassured_Roadmap\src\test\java\Opencart\suite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;OpenCart API Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;API Test Execution&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Opencart.Create_Session&quot;/&gt;
+      &lt;class name=&quot;Opencart.Add_Cart&quot;/&gt;
+      &lt;class name=&quot;Opencart.Get_CartContent&quot;/&gt;
+      &lt;class name=&quot;Opencart.Set_Cutsomer&quot;/&gt;
+      &lt;class name=&quot;Opencart.Shipping_Address&quot;/&gt;
+      &lt;class name=&quot;Opencart.Shipping_Methods&quot;/&gt;
+      &lt;class name=&quot;Opencart.Shipping_Method&quot;/&gt;
+      &lt;class name=&quot;Opencart.Payment_Address&quot;/&gt;
+      &lt;class name=&quot;Opencart.Payment_Methods&quot;/&gt;
+      &lt;class name=&quot;Opencart.Payment_Method&quot;/&gt;
+      &lt;class name=&quot;Opencart.Place_Order&quot;/&gt;
+      &lt;class name=&quot;Opencart.Order_Info&quot;/&gt;
+      &lt;class name=&quot;Opencart.Order_History_1&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- API Test Execution --&gt;
+&lt;/suite&gt; &lt;!-- OpenCart API Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for OpenCart API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">API Test Execution (13 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for OpenCart API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for OpenCart API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_OpenCart_API_Suite');
+function tableData_OpenCart_API_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(13);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'loginAPI')
+data.setCell(0, 2, 'Opencart.Create_Session')
+data.setCell(0, 3, 2858);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyOrderHistory')
+data.setCell(1, 2, 'Opencart.Order_History_1')
+data.setCell(1, 3, 400);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'place_Order')
+data.setCell(2, 2, 'Opencart.Place_Order')
+data.setCell(2, 3, 250);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'addOrder')
+data.setCell(3, 2, 'Opencart.Add_Cart')
+data.setCell(3, 3, 160);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'cartcontent')
+data.setCell(4, 2, 'Opencart.Get_CartContent')
+data.setCell(4, 3, 137);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'get_Paymentsmethods')
+data.setCell(5, 2, 'Opencart.Payment_Methods')
+data.setCell(5, 3, 136);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'shipping_Address')
+data.setCell(6, 2, 'Opencart.Shipping_Address')
+data.setCell(6, 3, 120);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'order_info')
+data.setCell(7, 2, 'Opencart.Order_Info')
+data.setCell(7, 3, 106);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'set_paymentMethod')
+data.setCell(8, 2, 'Opencart.Payment_Method')
+data.setCell(8, 3, 97);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'get_Shippingmethods')
+data.setCell(9, 2, 'Opencart.Shipping_Methods')
+data.setCell(9, 3, 92);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'set_shipping_Method')
+data.setCell(10, 2, 'Opencart.Shipping_Method')
+data.setCell(10, 3, 88);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'customer_info')
+data.setCell(11, 2, 'Opencart.Set_Cutsomer')
+data.setCell(11, 3, 88);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'set_paymentAddress')
+data.setCell(12, 2, 'Opencart.Payment_Address')
+data.setCell(12, 3, 80);
+window.suiteTableData['OpenCart_API_Suite']= { tableData: data, tableDiv: 'times-div-OpenCart_API_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <div id="times-div-OpenCart_API_Suite">
+              </div> <!-- times-div-OpenCart_API_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for OpenCart API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-OpenCart_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Create_Session</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">loginAPI</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Add_Cart</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">addOrder</span>
+                <span class="method-start">2936 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Get_CartContent</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">cartcontent</span>
+                <span class="method-start">3101 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Set_Cutsomer</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">customer_info</span>
+                <span class="method-start">3242 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Shipping_Address</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">shipping_Address</span>
+                <span class="method-start">3334 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Shipping_Methods</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">get_Shippingmethods</span>
+                <span class="method-start">3458 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Shipping_Method</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">set_shipping_Method</span>
+                <span class="method-start">3555 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Payment_Address</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">set_paymentAddress</span>
+                <span class="method-start">3647 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Payment_Methods</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">get_Paymentsmethods</span>
+                <span class="method-start">3731 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Payment_Method</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">set_paymentMethod</span>
+                <span class="method-start">3871 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Place_Order</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">place_Order</span>
+                <span class="method-start">3972 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Order_Info</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">order_info</span>
+                <span class="method-start">4227 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Opencart.Order_History_1</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">4337 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyOrderHistory</span>
+                <span class="method-start">4354 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

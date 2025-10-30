@@ -1,0 +1,5 @@
+package Opencart;
+
+public class Shipping_Method {
+
+}

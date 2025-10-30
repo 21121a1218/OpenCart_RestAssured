@@ -1,0 +1,23 @@
+package REST;
+import org.testng.annotations.Test;
+import org.testng.Assert;
+
+import io.restassured.RestAssured;
+import io.restassured.http.Method;
+import io.restassured.response.Response;
+import io.restassured.specification.RequestSpecification;
+
+public class TC_01 {
+@Test
+public void getweather()
+{
+	RestAssured.baseURI="http://restapi.demoqa.com/utilities/weather/city";
+	RequestSpecification httprequest = RestAssured.given();
+	Response response=httprequest.request(Method.GET,"Hyderabad");
+	String responseBody=response.getBody().asString();
+	System.out.println(responseBody);
+	int responsestatus=response.getStatusCode();
+	System.out.println(responsestatus);
+	Assert.assertEquals(responsestatus, 201);	
+			}
+}
