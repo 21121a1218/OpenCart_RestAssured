@@ -2,88 +2,88 @@
 <testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-30T17:04:34 IST" name="OpenCart API Suite" finished-at="2025-10-30T17:04:39 IST" duration-ms="4812">
+  <suite started-at="2025-10-31T12:48:27 IST" name="OpenCart API Suite" finished-at="2025-10-31T12:48:35 IST" duration-ms="7667">
     <groups>
     </groups>
-    <test started-at="2025-10-30T17:04:34 IST" name="API Test Execution" finished-at="2025-10-30T17:04:39 IST" duration-ms="4812">
+    <test started-at="2025-10-31T12:48:27 IST" name="API Test Execution" finished-at="2025-10-31T12:48:35 IST" duration-ms="7667">
       <class name="Opencart.Order_Info">
-        <test-method signature="order_info()[pri:0, instance:Opencart.Order_Info@7bbc8656]" started-at="2025-10-30T17:04:38 IST" name="order_info" finished-at="2025-10-30T17:04:39 IST" duration-ms="106" status="PASS">
+        <test-method signature="order_info()[pri:0, instance:Opencart.Order_Info@7bbc8656]" started-at="2025-10-31T12:48:34 IST" name="order_info" finished-at="2025-10-31T12:48:35 IST" duration-ms="124" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- order_info -->
       </class> <!-- Opencart.Order_Info -->
       <class name="Opencart.Payment_Method">
-        <test-method signature="set_paymentMethod()[pri:0, instance:Opencart.Payment_Method@7dfd3c81]" started-at="2025-10-30T17:04:38 IST" name="set_paymentMethod" finished-at="2025-10-30T17:04:38 IST" duration-ms="97" status="PASS">
+        <test-method signature="set_paymentMethod()[pri:0, instance:Opencart.Payment_Method@7dfd3c81]" started-at="2025-10-31T12:48:34 IST" name="set_paymentMethod" finished-at="2025-10-31T12:48:34 IST" duration-ms="74" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- set_paymentMethod -->
       </class> <!-- Opencart.Payment_Method -->
       <class name="Opencart.Order_History_1">
-        <test-method is-config="true" signature="setup()[pri:0, instance:Opencart.Order_History_1@21be3395]" started-at="2025-10-30T17:04:39 IST" name="setup" finished-at="2025-10-30T17:04:39 IST" duration-ms="14" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Opencart.Order_History_1@21be3395]" started-at="2025-10-31T12:48:35 IST" name="setup" finished-at="2025-10-31T12:48:35 IST" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyOrderHistory()[pri:0, instance:Opencart.Order_History_1@21be3395]" started-at="2025-10-30T17:04:39 IST" name="verifyOrderHistory" description="Verify that order history API returns 200 OK" finished-at="2025-10-30T17:04:39 IST" duration-ms="400" status="PASS">
+        <test-method signature="verifyOrderHistory()[pri:0, instance:Opencart.Order_History_1@21be3395]" started-at="2025-10-31T12:48:35 IST" name="verifyOrderHistory" description="Verify that order history API returns 200 OK" finished-at="2025-10-31T12:48:35 IST" duration-ms="452" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyOrderHistory -->
       </class> <!-- Opencart.Order_History_1 -->
       <class name="Opencart.Place_Order">
-        <test-method signature="place_Order()[pri:0, instance:Opencart.Place_Order@2584b82d]" started-at="2025-10-30T17:04:38 IST" name="place_Order" finished-at="2025-10-30T17:04:38 IST" duration-ms="250" status="PASS">
+        <test-method signature="place_Order()[pri:0, instance:Opencart.Place_Order@2584b82d]" started-at="2025-10-31T12:48:34 IST" name="place_Order" finished-at="2025-10-31T12:48:34 IST" duration-ms="786" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- place_Order -->
       </class> <!-- Opencart.Place_Order -->
       <class name="Opencart.Shipping_Address">
-        <test-method signature="shipping_Address()[pri:0, instance:Opencart.Shipping_Address@1807f5a7]" started-at="2025-10-30T17:04:38 IST" name="shipping_Address" finished-at="2025-10-30T17:04:38 IST" duration-ms="120" status="PASS">
+        <test-method signature="shipping_Address()[pri:0, instance:Opencart.Shipping_Address@1807f5a7]" started-at="2025-10-31T12:48:33 IST" name="shipping_Address" finished-at="2025-10-31T12:48:33 IST" duration-ms="194" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- shipping_Address -->
       </class> <!-- Opencart.Shipping_Address -->
       <class name="Opencart.Shipping_Methods">
-        <test-method signature="get_Shippingmethods()[pri:0, instance:Opencart.Shipping_Methods@1b919693]" started-at="2025-10-30T17:04:38 IST" name="get_Shippingmethods" finished-at="2025-10-30T17:04:38 IST" duration-ms="92" status="PASS">
+        <test-method signature="get_Shippingmethods()[pri:0, instance:Opencart.Shipping_Methods@1b919693]" started-at="2025-10-31T12:48:33 IST" name="get_Shippingmethods" finished-at="2025-10-31T12:48:33 IST" duration-ms="136" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- get_Shippingmethods -->
       </class> <!-- Opencart.Shipping_Methods -->
       <class name="Opencart.Get_CartContent">
-        <test-method signature="cartcontent()[pri:0, instance:Opencart.Get_CartContent@5276d6ee]" started-at="2025-10-30T17:04:37 IST" name="cartcontent" finished-at="2025-10-30T17:04:37 IST" duration-ms="137" status="PASS">
+        <test-method signature="cartcontent()[pri:0, instance:Opencart.Get_CartContent@5276d6ee]" started-at="2025-10-31T12:48:32 IST" name="cartcontent" finished-at="2025-10-31T12:48:32 IST" duration-ms="451" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- cartcontent -->
       </class> <!-- Opencart.Get_CartContent -->
       <class name="Opencart.Add_Cart">
-        <test-method signature="addOrder()[pri:0, instance:Opencart.Add_Cart@5c7bfdc1]" started-at="2025-10-30T17:04:37 IST" name="addOrder" finished-at="2025-10-30T17:04:37 IST" duration-ms="160" status="PASS">
+        <test-method signature="addOrder()[pri:0, instance:Opencart.Add_Cart@5c7bfdc1]" started-at="2025-10-31T12:48:32 IST" name="addOrder" finished-at="2025-10-31T12:48:32 IST" duration-ms="178" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addOrder -->
       </class> <!-- Opencart.Add_Cart -->
       <class name="Opencart.Payment_Address">
-        <test-method signature="set_paymentAddress()[pri:0, instance:Opencart.Payment_Address@4dc27487]" started-at="2025-10-30T17:04:38 IST" name="set_paymentAddress" finished-at="2025-10-30T17:04:38 IST" duration-ms="80" status="PASS">
+        <test-method signature="set_paymentAddress()[pri:0, instance:Opencart.Payment_Address@4dc27487]" started-at="2025-10-31T12:48:33 IST" name="set_paymentAddress" finished-at="2025-10-31T12:48:33 IST" duration-ms="149" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- set_paymentAddress -->
       </class> <!-- Opencart.Payment_Address -->
       <class name="Opencart.Set_Cutsomer">
-        <test-method signature="customer_info()[pri:0, instance:Opencart.Set_Cutsomer@71687585]" started-at="2025-10-30T17:04:37 IST" name="customer_info" finished-at="2025-10-30T17:04:38 IST" duration-ms="88" status="PASS">
+        <test-method signature="customer_info()[pri:0, instance:Opencart.Set_Cutsomer@71687585]" started-at="2025-10-31T12:48:32 IST" name="customer_info" finished-at="2025-10-31T12:48:33 IST" duration-ms="180" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- customer_info -->
       </class> <!-- Opencart.Set_Cutsomer -->
       <class name="Opencart.Payment_Methods">
-        <test-method signature="get_Paymentsmethods()[pri:0, instance:Opencart.Payment_Methods@6a4f1a55]" started-at="2025-10-30T17:04:38 IST" name="get_Paymentsmethods" finished-at="2025-10-30T17:04:38 IST" duration-ms="136" status="PASS">
+        <test-method signature="get_Paymentsmethods()[pri:0, instance:Opencart.Payment_Methods@6a4f1a55]" started-at="2025-10-31T12:48:33 IST" name="get_Paymentsmethods" finished-at="2025-10-31T12:48:34 IST" duration-ms="256" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- get_Paymentsmethods -->
       </class> <!-- Opencart.Payment_Methods -->
       <class name="Opencart.Create_Session">
-        <test-method signature="loginAPI()[pri:0, instance:Opencart.Create_Session@387a8303]" started-at="2025-10-30T17:04:34 IST" name="loginAPI" finished-at="2025-10-30T17:04:37 IST" duration-ms="2858" status="PASS">
+        <test-method signature="loginAPI()[pri:0, instance:Opencart.Create_Session@387a8303]" started-at="2025-10-31T12:48:27 IST" name="loginAPI" finished-at="2025-10-31T12:48:32 IST" duration-ms="4289" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginAPI -->
       </class> <!-- Opencart.Create_Session -->
       <class name="Opencart.Shipping_Method">
-        <test-method signature="set_shipping_Method()[pri:0, instance:Opencart.Shipping_Method@7fb4f2a9]" started-at="2025-10-30T17:04:38 IST" name="set_shipping_Method" finished-at="2025-10-30T17:04:38 IST" duration-ms="88" status="PASS">
+        <test-method signature="set_shipping_Method()[pri:0, instance:Opencart.Shipping_Method@7fb4f2a9]" started-at="2025-10-31T12:48:33 IST" name="set_shipping_Method" finished-at="2025-10-31T12:48:33 IST" duration-ms="101" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- set_shipping_Method -->
